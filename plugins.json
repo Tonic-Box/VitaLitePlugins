@@ -1,6 +1,6 @@
 {
   "name": "Vita Official",
-  "sequence": 1794907962,
+  "sequence": 1795372873,
   "plugins": [
     {
       "id": "vitavr",
@@ -146,6 +146,51 @@
       "readme": "https://github.com/Tonic-Box/VitaPluginsSource/blob/main/vitatithefarm/README.md",
       "icon": "https://raw.githubusercontent.com/Tonic-Box/VitaLitePlugins/HEAD/icons/vitatithefarm.png",
       "iconSha256": "bb8c00e4a488b39b65e4750c1017acd24b0d46c9e847a804328d662ed00efbdb"
+    },
+    {
+      "id": "vitabankvaluer",
+      "name": "Vita Bank Valuer",
+      "author": "TonicBox",
+      "description": "Shows you where the value in your bank is.",
+      "tags": [
+        "bank",
+        "value",
+        "valuer",
+        "prices",
+        "items",
+        "worth"
+      ],
+      "version": "1.0.0",
+      "minVita": "1.13.7_3",
+      "requires": [],
+      "url": "https://github.com/Tonic-Box/VitaLitePlugins/releases/download/vitabankvaluer-1.0.0/vitabankvaluer-1.0.0.jar",
+      "sha256": "22a5c486b6c9fc2d51d052c41980f943a7ad43661f6919c79a256b9ea773241e",
+      "size": 16622,
+      "source": "https://github.com/Tonic-Box/VitaPluginsSource/tree/main/vitabankvaluer",
+      "readme": "https://github.com/Tonic-Box/VitaPluginsSource/blob/main/vitabankvaluer/README.md",
+      "icon": "https://raw.githubusercontent.com/Tonic-Box/VitaLitePlugins/HEAD/icons/vitabankvaluer.png",
+      "iconSha256": "604cce5244bb6a37994d277ec4936ecff07424a4532bd917eb5aa8e62e86f224"
+    },
+    {
+      "id": "vitamulticlient",
+      "name": "Vita Multi-Client Util",
+      "author": "TonicBox",
+      "description": "Has your other logged-in clients follow, gather or act together.",
+      "tags": [
+        "multi",
+        "qol",
+        "ipc"
+      ],
+      "version": "1.0.0",
+      "minVita": "1.13.7_3",
+      "requires": [],
+      "url": "https://github.com/Tonic-Box/VitaLitePlugins/releases/download/vitamulticlient-1.0.0/vitamulticlient-1.0.0.jar",
+      "sha256": "3656b06cb56042a4f97f535621bb0f2bbf435ecf10b5e9f14e91a83e48f01f2e",
+      "size": 22727,
+      "source": "https://github.com/Tonic-Box/VitaPluginsSource/tree/main/vitamulticlient",
+      "readme": "https://github.com/Tonic-Box/VitaPluginsSource/blob/main/vitamulticlient/README.md",
+      "icon": "https://raw.githubusercontent.com/Tonic-Box/VitaLitePlugins/HEAD/icons/vitamulticlient.png",
+      "iconSha256": "0bca365f42d3b17f424ae739b72f7c3d52c66f106a39de506e996ad32869e11a"
     },
     {
       "id": "fourtifysgemmining",
