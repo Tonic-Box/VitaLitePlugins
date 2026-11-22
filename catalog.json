@@ -9,7 +9,7 @@
     "readme": "https://github.com/Tonic-Box/VitaPluginsSource/blob/main/vitavr/README.md",
     "project": "../VitaPluginsSource",
     "task": ":vitavr:buildPlugin",
-    "jar": "~/.runelite/sideloaded-plugins/VitaVR-*.jar",
+    "jar": "vitavr/build/plugin/VitaVR-*.jar",
     "icon": "vitavr/src/main/resources/com/tonic/vitavr/icon.png"
   },
   {
@@ -76,6 +76,32 @@
     "task": ":vitatithefarm:jar",
     "jar": "vitatithefarm/build/libs/VitaTitheFarm-*.jar",
     "icon": "vitatithefarm/icon.png"
+  },
+  {
+    "id": "vitabankvaluer",
+    "version": "1.0.0",
+    "author": "TonicBox",
+    "minVita": "1.13.7_3",
+    "requires": [],
+    "source": "https://github.com/Tonic-Box/VitaPluginsSource/tree/main/vitabankvaluer",
+    "readme": "https://github.com/Tonic-Box/VitaPluginsSource/blob/main/vitabankvaluer/README.md",
+    "project": "../VitaPluginsSource",
+    "task": ":vitabankvaluer:jar",
+    "jar": "vitabankvaluer/build/libs/VitaBankValuer-*.jar",
+    "icon": "vitabankvaluer/icon.png"
+  },
+  {
+    "id": "vitamulticlient",
+    "version": "1.0.0",
+    "author": "TonicBox",
+    "minVita": "1.13.7_3",
+    "requires": [],
+    "source": "https://github.com/Tonic-Box/VitaPluginsSource/tree/main/vitamulticlient",
+    "readme": "https://github.com/Tonic-Box/VitaPluginsSource/blob/main/vitamulticlient/README.md",
+    "project": "../VitaPluginsSource",
+    "task": ":vitamulticlient:jar",
+    "jar": "vitamulticlient/build/libs/VitaMultiClient-*.jar",
+    "icon": "vitamulticlient/icon.png"
   },
   {
     "id": "fourtifysgemmining",
