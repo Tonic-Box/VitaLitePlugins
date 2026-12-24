@@ -104,6 +104,19 @@
     "icon": "vitamulticlient/icon.png"
   },
   {
+    "id": "vitascripts",
+    "version": "1.0.0",
+    "author": "TonicBox",
+    "minVita": "1.13.10_5",
+    "requires": [],
+    "source": "https://github.com/Tonic-Box/VitaPluginsSource/tree/main/vitascripts",
+    "readme": "https://github.com/Tonic-Box/VitaPluginsSource/blob/main/vitascripts/README.md",
+    "project": "../VitaPluginsSource",
+    "task": ":vitascripts:jar",
+    "jar": "vitascripts/build/libs/VitaScripts-*.jar",
+    "icon": "vitascripts/src/main/resources/com/tonic/vitascripts/Test_icon.png"
+  },
+  {
     "id": "fourtifysgemmining",
     "version": "1.0.1",
     "author": "Fourtifys",
