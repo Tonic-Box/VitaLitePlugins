@@ -141,5 +141,18 @@
     "task": "jar",
     "jar": "build/libs/FourtifysTormentedDemons-*.jar",
     "icon": "src/main/resources/com/fourtifys/tormenteddemons/icon.png"
+  },
+  {
+    "id": "ugblackjack",
+    "version": "1.0.0",
+    "author": "IamZoY",
+    "minVita": "1.13.6_8",
+    "requires": [],
+    "source": "https://github.com/IamZoY/VitaUGPlugins/tree/main/UGBlackjack",
+    "readme": "https://github.com/IamZoY/VitaUGPlugins/blob/main/UGBlackjack/README.md",
+    "project": "../../VitaUGPlugins/UGBlackjack",
+    "task": "jar",
+    "jar": "build/libs/UGBlackjack-*.jar",
+    "icon": "src/main/resources/com/tonic/vitablackjack/icon.png"
   }
 ]
