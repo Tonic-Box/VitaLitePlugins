@@ -1,6 +1,6 @@
 {
   "name": "Vita Official",
-  "sequence": 1795372873,
+  "sequence": 1798133350,
   "plugins": [
     {
       "id": "vitavr",
@@ -191,6 +191,26 @@
       "readme": "https://github.com/Tonic-Box/VitaPluginsSource/blob/main/vitamulticlient/README.md",
       "icon": "https://raw.githubusercontent.com/Tonic-Box/VitaLitePlugins/HEAD/icons/vitamulticlient.png",
       "iconSha256": "0bca365f42d3b17f424ae739b72f7c3d52c66f106a39de506e996ad32869e11a"
+    },
+    {
+      "id": "vitascripts",
+      "name": "VitaScripts",
+      "author": "TonicBox",
+      "description": "Scripting language, editor and debug tools",
+      "tags": [
+        "TonicBox",
+        "scripts"
+      ],
+      "version": "1.0.0",
+      "minVita": "1.13.10_5",
+      "requires": [],
+      "url": "https://github.com/Tonic-Box/VitaLitePlugins/releases/download/vitascripts-1.0.0/vitascripts-1.0.0.jar",
+      "sha256": "68d78a02af65b5715dd202ee882c41104b61da80ae21b2a560c43d0215c82cd5",
+      "size": 552204,
+      "source": "https://github.com/Tonic-Box/VitaPluginsSource/tree/main/vitascripts",
+      "readme": "https://github.com/Tonic-Box/VitaPluginsSource/blob/main/vitascripts/README.md",
+      "icon": "https://raw.githubusercontent.com/Tonic-Box/VitaLitePlugins/HEAD/icons/vitascripts.png",
+      "iconSha256": "6f825ddde2cb792afaeb116c8229fc005d113afa1feac47b04e3c2195bcb19ac"
     },
     {
       "id": "fourtifysgemmining",
